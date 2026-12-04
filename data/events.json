@@ -694,5 +694,11 @@
     "source": "BioRN",
     "date_iso": "2027-01-28",
     "first_seen": "2026-12-02"
+  },
+  "https://www.uni-heidelberg.de/en/veranstaltungen/erc-proof-of-concept-workshop-2027-01-27": {
+    "title": "ERC Proof of Concept Workshop Idea Room, Im Neuenheimer Feld 370, 69120 Heidelberg",
+    "source": "hei_INNOVATION",
+    "date_iso": "2027-01-27",
+    "first_seen": "2026-12-04"
   }
 }
