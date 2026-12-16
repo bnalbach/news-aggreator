@@ -158,7 +158,7 @@
   "https://biorn.org/news-events/events/welcome-sessions-german-social-security-made-easy-webinar-techniker-krankenkasse/": {
     "title": "„Welcome Sessions – German Social Security Made Easy” | Webinar, Techniker Krankenkasse",
     "source": "BioRN",
-    "date_iso": "",
+    "date_iso": "2027-04-07",
     "first_seen": "2026-08-21"
   },
   "https://www.technologiepark-heidelberg.de/aktuelles/abb-innovation-connect-day/": {
@@ -560,7 +560,7 @@
   "https://biorn.org/news-events/events/webinar-clinical-development-unlocked-a-roadmap-from-research-to-clinical-products-current-insights-on-strategies-costs-and-challenges-from-biorn-members/": {
     "title": "Webinar: Clinical Development Unlocked – A roadmap from research to clinical products -current insights on strategies, costs and challenges from BioRN members",
     "source": "BioRN",
-    "date_iso": "2027-07-08",
+    "date_iso": "2027-10-13",
     "first_seen": "2026-10-30"
   },
   "https://biorn.org/news-events/events/trade-mission-to-indonesia-medtech-registration-deadline/": {
@@ -700,5 +700,41 @@
     "source": "hei_INNOVATION",
     "date_iso": "2027-01-27",
     "first_seen": "2026-12-04"
+  },
+  "https://biorn.org/news-events/events/dkfz-core-facility-day-2027/": {
+    "title": "DKFZ Core Facility Day 2027",
+    "source": "BioRN",
+    "date_iso": "2027-01-19",
+    "first_seen": "2026-12-16"
+  },
+  "https://biorn.org/news-events/events/aktuelle-trends-im-biomanufacturing/": {
+    "title": "Aktuelle Trends im Biomanufacturing",
+    "source": "BioRN",
+    "date_iso": "2027-02-25",
+    "first_seen": "2026-12-16"
+  },
+  "https://biorn.org/news-events/events/58th-dgms-annual-conference/": {
+    "title": "58th DGMS Annual Conference",
+    "source": "BioRN",
+    "date_iso": "2027-03-05",
+    "first_seen": "2026-12-16"
+  },
+  "https://biorn.org/news-events/events/advanced-therapies-uk-2027/": {
+    "title": "Advanced Therapies UK 2027",
+    "source": "BioRN",
+    "date_iso": "2027-03-10",
+    "first_seen": "2026-12-16"
+  },
+  "https://biorn.org/news-events/events/festival-of-biologics-2027/": {
+    "title": "Festival of Biologics 2027",
+    "source": "BioRN",
+    "date_iso": "2027-10-07",
+    "first_seen": "2026-12-16"
+  },
+  "https://biorn.org/news-events/events/biotechx-2027-redefining-the-future-of-healthcare-and-life-sciences/": {
+    "title": "BioTechX 2027 : Redefining the future of healthcare and life sciences",
+    "source": "BioRN",
+    "date_iso": "2027-10-13",
+    "first_seen": "2026-12-16"
   }
 }
